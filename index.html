@@ -5,25 +5,42 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bingo Juan Social</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at top,#7c3aed,#2e1065 70%);color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;text-align:center}
-.caja{max-width:480px;width:100%}
-.bolas{font-size:42px;letter-spacing:6px}
-h1{font-size:52px;margin:10px 0 0;line-height:1}
-.social{font-size:58px;font-weight:900;color:#facc15;text-shadow:0 0 18px #facc15;margin:0}
-.estrellas{color:#fde68a;font-size:24px;letter-spacing:8px}
-p{font-size:19px;line-height:1.5}
-.boton{display:block;background:#22c55e;color:#fff;text-decoration:none;font-size:28px;font-weight:900;padding:20px;border-radius:60px;margin:28px 0 18px;box-shadow:0 0 25px #22c55e;animation:pulso 1s infinite}
-@keyframes pulso{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.06);opacity:.75}}
-.aviso{font-size:14px;opacity:.9}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;min-height:100vh;color:#fff;text-align:center;padding:18px;background:radial-gradient(circle at 50% 0%,#a855f7 0%,#6d28d9 38%,#2e1065 78%)}
+.marco{max-width:500px;margin:auto;border:3px solid #facc15;border-radius:28px;padding:28px 20px 24px;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(0,0,0,.18));box-shadow:0 0 35px rgba(250,204,21,.55),inset 0 0 25px rgba(255,255,255,.12)}
+.bolas{display:flex;justify-content:center;gap:9px;margin-bottom:16px}
+.bola{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;color:#fff;box-shadow:inset -8px -10px 16px rgba(0,0,0,.35),inset 7px 8px 12px rgba(255,255,255,.55),0 6px 14px rgba(0,0,0,.35);animation:flota 1.8s ease-in-out infinite}
+.bola:nth-child(1){background:#eab308}.bola:nth-child(2){background:#ef4444;animation-delay:.15s}.bola:nth-child(3){background:#2563eb;animation-delay:.3s}.bola:nth-child(4){background:#22c55e;animation-delay:.45s}.bola:nth-child(5){background:#d946ef;animation-delay:.6s}
+@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.pequeno{letter-spacing:5px;font-weight:bold;color:#fde68a;margin:0}
+h1{font-size:54px;line-height:.95;margin:8px 0 0;text-shadow:0 4px 0 rgba(0,0,0,.25)}
+.social{font-size:64px;font-weight:900;line-height:1;margin:2px 0;color:#facc15;text-shadow:0 0 8px #fff7cc,0 0 24px #facc15,0 5px 0 #92400e}
+.estrellas{color:#fde68a;font-size:27px;letter-spacing:10px;text-shadow:0 0 12px #facc15}
+.linea{height:2px;background:linear-gradient(90deg,transparent,#facc15,transparent);margin:18px 0}
+.texto{font-size:20px;line-height:1.45;margin:0}
+.beneficios{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:18px 0 4px}
+.beneficios span{background:rgba(255,255,255,.16);border:1px solid rgba(250,204,21,.65);padding:8px 11px;border-radius:30px;font-size:14px;font-weight:bold}
+.boton{display:block;background:linear-gradient(180deg,#4ade80,#16a34a);color:#fff;text-decoration:none;font-size:29px;font-weight:900;padding:21px 12px;border-radius:60px;margin:24px 0 14px;border:3px solid #bbf7d0;box-shadow:0 0 28px #22c55e,0 8px 0 #14532d;animation:pulso 1s infinite}
+@keyframes pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+.aviso{font-size:14px;line-height:1.5;opacity:.95;margin:0}
 </style>
 </head>
 <body>
-<div class="caja">
-<div class="bolas">🟡🔴🔵🟢🟣</div>
+<div class="marco">
+<div class="bolas">
+<div class="bola">7</div><div class="bola">15</div><div class="bola">23</div><div class="bola">38</div><div class="bola">49</div>
+</div>
+<p class="pequeno">★ BIENVENIDOS ★</p>
 <h1>BINGO JUAN</h1>
 <p class="social">SOCIAL</p>
 <div class="estrellas">★ ★ ★ ★ ★</div>
-<p>Únete a nuestro grupo de WhatsApp y participa con nosotros.</p>
+<div class="linea"></div>
+<p class="texto">Únete a nuestro grupo de WhatsApp y participa con nosotros.</p>
+<div class="beneficios">
+<span>🎱 Bingos en vivo</span>
+<span>👥 Grupo activo</span>
+<span>📲 Entra fácil</span>
+</div>
 <a class="boton" href="https://chat.whatsapp.com/DPnxkbdNYIwGbcBu5Mk9RZ?s=cl&p=a&iam=2">ÚNETE AQUÍ</a>
 <p class="aviso">🔞 Solo para mayores de 18 años.<br>Juega con responsabilidad.</p>
 </div>
