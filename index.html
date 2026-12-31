@@ -2,38 +2,33 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bingo Juan Social +18</title>
-<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bingo Juan Social</title>
 <style>
-body{margin:0;font-family:Arial,sans-serif;text-align:center;color:#fff;background:radial-gradient(circle,#7b00ff,#1a0033);overflow-x:hidden}
-img{width:100%;max-width:700px;display:block;margin:auto;border-radius:0 0 20px 20px;box-shadow:0 0 30px gold}
-h1{font-family:'Luckiest Guy',cursive;font-size:38px;line-height:1;margin:12px 5px 5px;color:#ffd700;text-shadow:3px 3px 0 #b8860b,0 0 20px #ff0}
-.social{display:block;font-size:58px;background:linear-gradient(#fff7ae,#ffd700,#ff8c00,#ffd700);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(3px 3px 0 #7a4d00) drop-shadow(0 0 15px gold)}
-.badge{background:red;padding:4px 12px;border-radius:20px;font-weight:bold;font-size:14px}
-.desc{font-size:15px;margin:8px 15px 0}
-.star{position:fixed;font-size:18px;animation:titilaStar .6s infinite alternate;pointer-events:none;opacity:.9}
-@keyframes titilaStar{from{opacity:.15;transform:scale(.7)}to{opacity:1;transform:scale(1.3)}}
-.dedos{font-size:38px;margin:6px 0 0;line-height:1;animation:dedos .5s infinite alternate}
-@keyframes dedos{from{transform:translateY(0);opacity:.6}to{transform:translateY(10px);opacity:1}}
-.btn{display:inline-block;margin:12px;padding:16px 42px;font-size:28px;font-weight:bold;color:#fff;background:#25D366;border-radius:50px;text-decoration:none;animation:titila .7s infinite alternate;box-shadow:0 0 35px #25D366}
-@keyframes titila{from{transform:scale(1)}to{transform:scale(1.08);opacity:.85}}
-.legal{font-size:10px;opacity:.75;padding:8px 25px 18px;line-height:1.4}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at top,#7c3aed,#2e1065 70%);color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;text-align:center}
+.caja{max-width:480px;width:100%}
+.bolas{font-size:42px;letter-spacing:6px}
+h1{font-size:52px;margin:10px 0 0;line-height:1}
+.social{font-size:58px;font-weight:900;color:#facc15;text-shadow:0 0 18px #facc15;margin:0}
+.estrellas{color:#fde68a;font-size:24px;letter-spacing:8px}
+p{font-size:19px;line-height:1.5}
+.boton{display:block;background:#22c55e;color:#fff;text-decoration:none;font-size:28px;font-weight:900;padding:20px;border-radius:60px;margin:28px 0 18px;box-shadow:0 0 25px #22c55e;animation:pulso 1s infinite}
+@keyframes pulso{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.06);opacity:.75}}
+.aviso{font-size:14px;opacity:.9}
 </style>
 </head>
 <body>
-<span class="star" style="top:10%;left:5%">✨</span>
-<span class="star" style="top:18%;right:6%;animation-delay:.2s">⭐</span>
-<span class="star" style="top:42%;left:4%;animation-delay:.4s">✨</span>
-<span class="star" style="top:55%;right:5%;animation-delay:.1s">✨</span>
-<span class="star" style="top:78%;left:7%;animation-delay:.3s">⭐</span>
-<span class="star" style="top:88%;right:8%;animation-delay:.5s">✨</span>
-<img src="IMG-20261230-WA0249.jpg" alt="Bingo Juan Social">
-<h1>BINGO JUAN <span class="social">SOCIAL</span></h1>
-<span class="badge">+18</span>
-<p class="desc">Comunidad familiar de entretenimiento. Juega con responsabilidad.</p>
-<div class="dedos">👇 👇 👇</div>
-<a class="btn" href="https://chat.whatsapp.com/DPnxkbdNYIwGbcBu5Mk9RZ?s=cl&p=a&iam=2" target="_blank">ÚNETE AQUÍ</a>
-<div class="legal">🔞 Solo mayores de 18 años. Actividad recreativa y social, sin garantía de ganancias. Participa solo si es legal en tu localidad. No afiliado a Meta, Facebook, Instagram ni WhatsApp.</div>
+<div class="caja">
+<div class="bolas">🟡🔴🔵🟢🟣</div>
+<h1>BINGO JUAN</h1>
+<p class="social">SOCIAL</p>
+<div class="estrellas">★ ★ ★ ★ ★</div>
+<p>Únete a nuestro grupo de WhatsApp y participa con nosotros.</p>
+<a class="boton" href="https://chat.whatsapp.com/DPnxkbdNYIwGbcBu5Mk9RZ?s=cl&p=a&iam=2">ÚNETE AQUÍ</a>
+<p class="aviso">🔞 Solo para mayores de 18 años.<br>Juega con responsabilidad.</p>
+</div>
+<script>
+fetch("https://euejczncdtxxlpskllgq.supabase.co/rest/v1/config?id=eq.1&select=links",{headers:{apikey:"sb_publishable_CJQ6LsMKyz_37Ha1zrgBEw_pVesXaJJ",Authorization:"Bearer sb_publishable_CJQ6LsMKyz_37Ha1zrgBEw_pVesXaJJ"}}).then(r=>r.json()).then(d=>{let l=(d[0].links||[]).find(x=>x.activo&&x.url);if(l)document.querySelectorAll('a[href*="whatsapp.com"]').forEach(a=>a.href=l.url)});
+</script>
 </body>
 </html>
